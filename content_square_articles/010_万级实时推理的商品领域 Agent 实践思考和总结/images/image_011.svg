@@ -1,0 +1,1588 @@
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentstyletype="text/css" height="1358px" preserveAspectRatio="none" style="width:4512px;height:1358px;background:#FFFFFF;" version="1.1" viewBox="0 0 4512 1358" width="4512px" zoomAndPan="magnify">
+   <defs>
+   </defs>
+   <g>
+    <text fill="#000000" font-family="Verdana" font-size="22" font-weight="bold" lengthAdjust="spacing" textLength="265" x="2119" y="37.1182">
+     
+     
+     
+     AI Agent SDK 核心类图
+    </text>
+    <g>
+     <rect fill="#FFEFD5" height="215.1" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="1214" x="12" y="362.7873">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="157" x="540.5" y="378.8625">
+      
+      
+      
+      Annotations (注解层)
+     </text>
+    </g>
+    <g>
+     <rect fill="#E0FFFF" height="461" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="772" x="3734" y="405.3273">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="213" x="4013.5" y="421.4025">
+      
+      
+      
+      Core Interfaces (核心接口层)
+     </text>
+    </g>
+    <g>
+     <rect fill="#F0FFF0" height="624.65" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="893" x="38" y="727.7973">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="226" x="371.5" y="743.8725">
+      
+      
+      
+      Action Hierarchy (Action层级)
+     </text>
+    </g>
+    <g>
+     <rect fill="#FFF0F5" height="526.66" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="905" x="1250" y="59.7373">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="227" x="1589" y="75.8125">
+      
+      
+      
+      Runtime Engine (运行时引擎层)
+     </text>
+    </g>
+    <g>
+     <rect fill="#F5F5DC" height="279.75" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="1531" x="2179" y="330.4673">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="287" x="2801" y="346.5425">
+      
+      
+      
+      Scanner &amp; Executor (扫描器与执行器层)
+     </text>
+    </g>
+    <g>
+     <rect fill="#FFFACD" height="529.16" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="684" x="2299" y="634.2173">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="109" x="2586.5" y="650.2925">
+      
+      
+      
+      Model (模型层)
+     </text>
+    </g>
+    <g>
+     <rect codeline="13" fill="#FFFFFF" height="163.1025" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="201" x="570.5" y="398.7873">
+     </rect>
+     <ellipse cx="595.2" cy="412.7873" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M595.2,416.4904 Q594.6063,416.4904 594.1688,415.842 Q593.7313,415.1936 593.7313,414.0217 Q593.7313,412.4904 594.5906,410.7326 Q595.45,408.9748 596.6531,408.9748 Q597.0281,408.9748 597.2938,409.1857 Q597.5594,409.3967 597.325,409.8498 L597.1688,408.8967 L598.5906,408.8967 L597.9344,413.4748 Q597.8719,414.0061 597.7938,414.4279 Q597.7313,414.7873 597.7313,414.9592 Q597.7313,415.1154 597.7469,415.1311 Q597.7625,415.1467 597.7156,415.1467 Q598.0281,415.1467 598.3641,414.3576 Q598.7,413.5686 598.7,412.0373 Q598.7,409.5217 597.9109,408.7561 Q597.1219,407.9904 596.2625,407.9904 Q595.2313,407.9904 594.3563,409.1076 Q593.4813,410.2248 593.4813,413.0998 Q593.4813,415.5998 594.2,416.7639 Q594.9188,417.9279 596.0594,417.9279 Q596.95,417.9279 597.6375,417.4514 Q598.325,416.9748 598.95,415.7248 L600.0594,416.0842 Q599.1844,417.8498 598.2391,418.4982 Q597.2938,419.1467 596.0594,419.1467 Q594.1531,419.1467 593.0125,417.4045 Q591.8719,415.6623 591.8719,413.0998 Q591.8719,410.2717 593.1531,408.5607 Q594.4344,406.8498 596.2625,406.8498 Q597.8094,406.8498 598.9031,408.0764 Q599.9969,409.3029 599.9969,411.9748 Q599.9969,414.0529 599.2547,415.2717 Q598.5125,416.4904 597.5281,416.4904 Q597.0281,416.4904 596.7156,416.1232 Q596.4031,415.7561 596.4656,416.2717 Q596.6688,415.8342 596.2234,416.1623 Q595.7781,416.4904 595.2,416.4904 Z M595.4656,415.2717 Q595.6844,415.2717 595.95,414.9123 Q596.2156,414.5529 596.3875,413.6936 L596.8406,410.4436 Q596.9031,410.2092 596.8328,410.1311 Q596.7625,410.0529 596.6531,410.0529 Q596.4188,410.0529 595.8484,411.2795 Q595.2781,412.5061 595.2781,414.4904 Q595.2781,415.0061 595.3484,415.1389 Q595.4188,415.2717 595.4656,415.2717 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="147" x="609.8" y="418.3552">
+      
+      
+      
+      AIWorkFlowDefine
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="571.5" x2="770.5" y1="426.7873" y2="426.7873">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="571.5" x2="770.5" y1="434.7873" y2="434.7873">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="110" x="576.5" y="452.8625">
+      
+      
+      
+      +code(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="109" x="576.5" y="469.8771">
+      
+      
+      
+      +desc(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="140" x="576.5" y="486.8918">
+      
+      
+      
+      +expose(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="189" x="576.5" y="503.9064">
+      
+      
+      
+      +enableSession(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="139" x="576.5" y="520.9211">
+      
+      
+      
+      +aiReq(): Class&lt;?&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="147" x="576.5" y="537.9357">
+      
+      
+      
+      +aiResp(): Class&lt;?&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="168" x="576.5" y="554.9504">
+      
+      
+      
+      +defaultSceneId(): long
+     </text>
+    </g>
+    <g>
+     <rect codeline="23" fill="#FFFFFF" height="78.0293" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="145" x="28.5" y="441.3273">
+     </rect>
+     <ellipse cx="41.5" cy="455.3273" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M41.5,459.0304 Q40.9063,459.0304 40.4688,458.382 Q40.0313,457.7336 40.0313,456.5617 Q40.0313,455.0304 40.8906,453.2726 Q41.75,451.5148 42.9531,451.5148 Q43.3281,451.5148 43.5938,451.7257 Q43.8594,451.9367 43.625,452.3898 L43.4688,451.4367 L44.8906,451.4367 L44.2344,456.0148 Q44.1719,456.5461 44.0938,456.9679 Q44.0313,457.3273 44.0313,457.4992 Q44.0313,457.6554 44.0469,457.6711 Q44.0625,457.6867 44.0156,457.6867 Q44.3281,457.6867 44.6641,456.8976 Q45,456.1086 45,454.5773 Q45,452.0617 44.2109,451.2961 Q43.4219,450.5304 42.5625,450.5304 Q41.5313,450.5304 40.6563,451.6476 Q39.7813,452.7648 39.7813,455.6398 Q39.7813,458.1398 40.5,459.3039 Q41.2188,460.4679 42.3594,460.4679 Q43.25,460.4679 43.9375,459.9914 Q44.625,459.5148 45.25,458.2648 L46.3594,458.6242 Q45.4844,460.3898 44.5391,461.0382 Q43.5938,461.6867 42.3594,461.6867 Q40.4531,461.6867 39.3125,459.9445 Q38.1719,458.2023 38.1719,455.6398 Q38.1719,452.8117 39.4531,451.1007 Q40.7344,449.3898 42.5625,449.3898 Q44.1094,449.3898 45.2031,450.6164 Q46.2969,451.8429 46.2969,454.5148 Q46.2969,456.5929 45.5547,457.8117 Q44.8125,459.0304 43.8281,459.0304 Q43.3281,459.0304 43.0156,458.6632 Q42.7031,458.2961 42.7656,458.8117 Q42.9688,458.3742 42.5234,458.7023 Q42.0781,459.0304 41.5,459.0304 Z M41.7656,457.8117 Q41.9844,457.8117 42.25,457.4523 Q42.5156,457.0929 42.6875,456.2336 L43.1406,452.9836 Q43.2031,452.7492 43.1328,452.6711 Q43.0625,452.5929 42.9531,452.5929 Q42.7188,452.5929 42.1484,453.8195 Q41.5781,455.0461 41.5781,457.0304 Q41.5781,457.5461 41.6484,457.6789 Q41.7188,457.8117 41.7656,457.8117 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="117" x="53.5" y="460.8952">
+      
+      
+      
+      AIActionDefine
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="29.5" x2="172.5" y1="469.3273" y2="469.3273">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="29.5" x2="172.5" y1="477.3273" y2="477.3273">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="110" x="34.5" y="495.4025">
+      
+      
+      
+      +code(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="109" x="34.5" y="512.4171">
+      
+      
+      
+      +desc(): String
+     </text>
+    </g>
+    <g>
+     <rect codeline="28" fill="#FFFFFF" height="129.0732" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="166" x="369" y="415.8073">
+     </rect>
+     <ellipse cx="407.25" cy="429.8073" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M407.25,433.5104 Q406.6563,433.5104 406.2188,432.862 Q405.7813,432.2136 405.7813,431.0417 Q405.7813,429.5104 406.6406,427.7526 Q407.5,425.9948 408.7031,425.9948 Q409.0781,425.9948 409.3438,426.2057 Q409.6094,426.4167 409.375,426.8698 L409.2188,425.9167 L410.6406,425.9167 L409.9844,430.4948 Q409.9219,431.0261 409.8438,431.4479 Q409.7813,431.8073 409.7813,431.9792 Q409.7813,432.1354 409.7969,432.1511 Q409.8125,432.1667 409.7656,432.1667 Q410.0781,432.1667 410.4141,431.3776 Q410.75,430.5886 410.75,429.0573 Q410.75,426.5417 409.9609,425.7761 Q409.1719,425.0104 408.3125,425.0104 Q407.2813,425.0104 406.4063,426.1276 Q405.5313,427.2448 405.5313,430.1198 Q405.5313,432.6198 406.25,433.7839 Q406.9688,434.9479 408.1094,434.9479 Q409,434.9479 409.6875,434.4714 Q410.375,433.9948 411,432.7448 L412.1094,433.1042 Q411.2344,434.8698 410.2891,435.5182 Q409.3438,436.1667 408.1094,436.1667 Q406.2031,436.1667 405.0625,434.4245 Q403.9219,432.6823 403.9219,430.1198 Q403.9219,427.2917 405.2031,425.5807 Q406.4844,423.8698 408.3125,423.8698 Q409.8594,423.8698 410.9531,425.0964 Q412.0469,426.3229 412.0469,428.9948 Q412.0469,431.0729 411.3047,432.2917 Q410.5625,433.5104 409.5781,433.5104 Q409.0781,433.5104 408.7656,433.1432 Q408.4531,432.7761 408.5156,433.2917 Q408.7188,432.8542 408.2734,433.1823 Q407.8281,433.5104 407.25,433.5104 Z M407.5156,432.2917 Q407.7344,432.2917 408,431.9323 Q408.2656,431.5729 408.4375,430.7136 L408.8906,427.4636 Q408.9531,427.2292 408.8828,427.1511 Q408.8125,427.0729 408.7031,427.0729 Q408.4688,427.0729 407.8984,428.2995 Q407.3281,429.5261 407.3281,431.5104 Q407.3281,432.0261 407.3984,432.1589 Q407.4688,432.2917 407.5156,432.2917 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="82" x="424.75" y="435.3752">
+      
+      
+      
+      AiFunction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="370" x2="534" y1="443.8073" y2="443.8073">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="370" x2="534" y1="451.8073" y2="451.8073">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="115" x="375" y="469.8825">
+      
+      
+      
+      +name(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="154" x="375" y="486.8971">
+      
+      
+      
+      +description(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="120" x="375" y="503.9118">
+      
+      
+      
+      +tags(): String[]
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="140" x="375" y="520.9264">
+      
+      
+      
+      +expose(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="124" x="375" y="537.9411">
+      
+      
+      
+      +author(): String
+     </text>
+    </g>
+    <g>
+     <rect codeline="36" fill="#FFFFFF" height="61.0146" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="125" x="208.5" y="449.8373">
+     </rect>
+     <ellipse cx="249.75" cy="463.8373" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M249.75,467.5404 Q249.1563,467.5404 248.7188,466.892 Q248.2813,466.2436 248.2813,465.0717 Q248.2813,463.5404 249.1406,461.7826 Q250,460.0248 251.2031,460.0248 Q251.5781,460.0248 251.8438,460.2357 Q252.1094,460.4467 251.875,460.8998 L251.7188,459.9467 L253.1406,459.9467 L252.4844,464.5248 Q252.4219,465.0561 252.3438,465.4779 Q252.2813,465.8373 252.2813,466.0092 Q252.2813,466.1654 252.2969,466.1811 Q252.3125,466.1967 252.2656,466.1967 Q252.5781,466.1967 252.9141,465.4076 Q253.25,464.6186 253.25,463.0873 Q253.25,460.5717 252.4609,459.8061 Q251.6719,459.0404 250.8125,459.0404 Q249.7813,459.0404 248.9063,460.1576 Q248.0313,461.2748 248.0313,464.1498 Q248.0313,466.6498 248.75,467.8139 Q249.4688,468.9779 250.6094,468.9779 Q251.5,468.9779 252.1875,468.5014 Q252.875,468.0248 253.5,466.7748 L254.6094,467.1342 Q253.7344,468.8998 252.7891,469.5482 Q251.8438,470.1967 250.6094,470.1967 Q248.7031,470.1967 247.5625,468.4545 Q246.4219,466.7123 246.4219,464.1498 Q246.4219,461.3217 247.7031,459.6107 Q248.9844,457.8998 250.8125,457.8998 Q252.3594,457.8998 253.4531,459.1264 Q254.5469,460.3529 254.5469,463.0248 Q254.5469,465.1029 253.8047,466.3217 Q253.0625,467.5404 252.0781,467.5404 Q251.5781,467.5404 251.2656,467.1732 Q250.9531,466.8061 251.0156,467.3217 Q251.2188,466.8842 250.7734,467.2123 Q250.3281,467.5404 249.75,467.5404 Z M250.0156,466.3217 Q250.2344,466.3217 250.5,465.9623 Q250.7656,465.6029 250.9375,464.7436 L251.3906,461.4936 Q251.4531,461.2592 251.3828,461.1811 Q251.3125,461.1029 251.2031,461.1029 Q250.9688,461.1029 250.3984,462.3295 Q249.8281,463.5561 249.8281,465.5404 Q249.8281,466.0561 249.8984,466.1889 Q249.9688,466.3217 250.0156,466.3217 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="35" x="267.25" y="469.4052">
+      
+      
+      
+      Bind
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="209.5" x2="332.5" y1="477.8373" y2="477.8373">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="209.5" x2="332.5" y1="485.8373" y2="485.8373">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="113" x="214.5" y="503.9125">
+      
+      
+      
+      +value(): String
+     </text>
+    </g>
+    <g>
+     <rect codeline="40" fill="#FFFFFF" height="146.0879" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="186" x="807" y="407.2973">
+     </rect>
+     <ellipse cx="848.75" cy="421.2973" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M848.75,425.0004 Q848.1563,425.0004 847.7188,424.352 Q847.2813,423.7036 847.2813,422.5317 Q847.2813,421.0004 848.1406,419.2426 Q849,417.4848 850.2031,417.4848 Q850.5781,417.4848 850.8438,417.6957 Q851.1094,417.9067 850.875,418.3598 L850.7188,417.4067 L852.1406,417.4067 L851.4844,421.9848 Q851.4219,422.5161 851.3438,422.9379 Q851.2813,423.2973 851.2813,423.4692 Q851.2813,423.6254 851.2969,423.6411 Q851.3125,423.6567 851.2656,423.6567 Q851.5781,423.6567 851.9141,422.8676 Q852.25,422.0786 852.25,420.5473 Q852.25,418.0317 851.4609,417.2661 Q850.6719,416.5004 849.8125,416.5004 Q848.7813,416.5004 847.9063,417.6176 Q847.0313,418.7348 847.0313,421.6098 Q847.0313,424.1098 847.75,425.2739 Q848.4688,426.4379 849.6094,426.4379 Q850.5,426.4379 851.1875,425.9614 Q851.875,425.4848 852.5,424.2348 L853.6094,424.5942 Q852.7344,426.3598 851.7891,427.0082 Q850.8438,427.6567 849.6094,427.6567 Q847.7031,427.6567 846.5625,425.9145 Q845.4219,424.1723 845.4219,421.6098 Q845.4219,418.7817 846.7031,417.0707 Q847.9844,415.3598 849.8125,415.3598 Q851.3594,415.3598 852.4531,416.5864 Q853.5469,417.8129 853.5469,420.4848 Q853.5469,422.5629 852.8047,423.7817 Q852.0625,425.0004 851.0781,425.0004 Q850.5781,425.0004 850.2656,424.6332 Q849.9531,424.2661 850.0156,424.7817 Q850.2188,424.3442 849.7734,424.6723 Q849.3281,425.0004 848.75,425.0004 Z M849.0156,423.7817 Q849.2344,423.7817 849.5,423.4223 Q849.7656,423.0629 849.9375,422.2036 L850.3906,418.9536 Q850.4531,418.7192 850.3828,418.6411 Q850.3125,418.5629 850.2031,418.5629 Q849.9688,418.5629 849.3984,419.7895 Q848.8281,421.0161 848.8281,423.0004 Q848.8281,423.5161 848.8984,423.6489 Q848.9688,423.7817 849.0156,423.7817 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="95" x="866.25" y="426.8652">
+      
+      
+      
+      AiParameter
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="808" x2="992" y1="435.2973" y2="435.2973">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="808" x2="992" y1="443.2973" y2="443.2973">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="115" x="813" y="461.3725">
+      
+      
+      
+      +name(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="154" x="813" y="478.3871">
+      
+      
+      
+      +description(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="108" x="813" y="495.4018">
+      
+      
+      
+      +type(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="147" x="813" y="512.4164">
+      
+      
+      
+      +required(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="163" x="813" y="529.4311">
+      
+      
+      
+      +defaultValue(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="174" x="813" y="546.4457">
+      
+      
+      
+      +enumValues(): String[]
+     </text>
+    </g>
+    <g>
+     <rect codeline="49" fill="#FFFFFF" height="78.0293" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="182" x="1028" y="441.3273">
+     </rect>
+     <ellipse cx="1083.75" cy="455.3273" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M1083.75,459.0304 Q1083.1563,459.0304 1082.7188,458.382 Q1082.2813,457.7336 1082.2813,456.5617 Q1082.2813,455.0304 1083.1406,453.2726 Q1084,451.5148 1085.2031,451.5148 Q1085.5781,451.5148 1085.8438,451.7257 Q1086.1094,451.9367 1085.875,452.3898 L1085.7188,451.4367 L1087.1406,451.4367 L1086.4844,456.0148 Q1086.4219,456.5461 1086.3438,456.9679 Q1086.2813,457.3273 1086.2813,457.4992 Q1086.2813,457.6554 1086.2969,457.6711 Q1086.3125,457.6867 1086.2656,457.6867 Q1086.5781,457.6867 1086.9141,456.8976 Q1087.25,456.1086 1087.25,454.5773 Q1087.25,452.0617 1086.4609,451.2961 Q1085.6719,450.5304 1084.8125,450.5304 Q1083.7813,450.5304 1082.9063,451.6476 Q1082.0313,452.7648 1082.0313,455.6398 Q1082.0313,458.1398 1082.75,459.3039 Q1083.4688,460.4679 1084.6094,460.4679 Q1085.5,460.4679 1086.1875,459.9914 Q1086.875,459.5148 1087.5,458.2648 L1088.6094,458.6242 Q1087.7344,460.3898 1086.7891,461.0382 Q1085.8438,461.6867 1084.6094,461.6867 Q1082.7031,461.6867 1081.5625,459.9445 Q1080.4219,458.2023 1080.4219,455.6398 Q1080.4219,452.8117 1081.7031,451.1007 Q1082.9844,449.3898 1084.8125,449.3898 Q1086.3594,449.3898 1087.4531,450.6164 Q1088.5469,451.8429 1088.5469,454.5148 Q1088.5469,456.5929 1087.8047,457.8117 Q1087.0625,459.0304 1086.0781,459.0304 Q1085.5781,459.0304 1085.2656,458.6632 Q1084.9531,458.2961 1085.0156,458.8117 Q1085.2188,458.3742 1084.7734,458.7023 Q1084.3281,459.0304 1083.75,459.0304 Z M1084.0156,457.8117 Q1084.2344,457.8117 1084.5,457.4523 Q1084.7656,457.0929 1084.9375,456.2336 L1085.3906,452.9836 Q1085.4531,452.7492 1085.3828,452.6711 Q1085.3125,452.5929 1085.2031,452.5929 Q1084.9688,452.5929 1084.3984,453.8195 Q1083.8281,455.0461 1083.8281,457.0304 Q1083.8281,457.5461 1083.8984,457.6789 Q1083.9688,457.8117 1084.0156,457.8117 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="63" x="1101.25" y="460.8952">
+      
+      
+      
+      AiResult
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1029" x2="1209" y1="469.3273" y2="469.3273">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1029" x2="1209" y1="477.3273" y2="477.3273">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="154" x="1034" y="495.4025">
+      
+      
+      
+      +description(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="170" x="1034" y="512.4171">
+      
+      
+      
+      +fields(): AiResultField[]
+     </text>
+    </g>
+    <g>
+     <rect codeline="58" fill="#FFFFFF" height="78.0293" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="340" x="3750" y="441.3273">
+     </rect>
+     <ellipse cx="3763" cy="455.3273" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M3759.5938,450.1086 L3759.5938,449.0148 L3765.5938,449.0148 L3765.5938,450.1086 L3763.7188,450.1086 Q3763.5781,450.1086 3763.5234,450.1476 Q3763.4688,450.1867 3763.4688,450.2961 L3763.4688,459.7804 Q3763.4688,459.8898 3763.5234,459.9289 Q3763.5781,459.9679 3763.7188,459.9679 L3765.5938,459.9679 L3765.5938,461.0617 L3759.5938,461.0617 L3759.5938,459.9679 L3761.4688,459.9679 Q3761.6563,459.9679 3761.6875,459.9367 Q3761.7188,459.9054 3761.7188,459.7804 L3761.7188,450.2961 Q3761.7188,450.1711 3761.6875,450.1398 Q3761.6563,450.1086 3761.4688,450.1086 L3759.5938,450.1086 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="95" x="3775" y="460.8952">
+      
+      
+      
+      AIWorkflow
+     </text>
+     <rect fill="#FFFFFF" height="16.584" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:2.0,2.0;" width="215" x="3878" y="438.3273">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="213" x="3879" y="451.3918">
+      
+      
+      
+      R extends AIReq, S extends AIResp
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3751" x2="4089" y1="469.3273" y2="469.3273">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3751" x2="4089" y1="477.3273" y2="477.3273">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="152" x="3756" y="495.4025">
+      
+      
+      
+      +initAllActions(): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="289" x="3756" y="512.4171">
+      
+      
+      
+      +getAllActions(): List&lt;ActionDescriptor&gt;
+     </text>
+    </g>
+    <g>
+     <rect codeline="63" fill="#FFFFFF" height="95.0439" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="199" x="4290.5" y="738.2673">
+     </rect>
+     <ellipse cx="4361.75" cy="752.2673" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M4358.3438,747.0486 L4358.3438,745.9548 L4364.3438,745.9548 L4364.3438,747.0486 L4362.4688,747.0486 Q4362.3281,747.0486 4362.2734,747.0876 Q4362.2188,747.1267 4362.2188,747.2361 L4362.2188,756.7204 Q4362.2188,756.8298 4362.2734,756.8689 Q4362.3281,756.9079 4362.4688,756.9079 L4364.3438,756.9079 L4364.3438,758.0017 L4358.3438,758.0017 L4358.3438,756.9079 L4360.2188,756.9079 Q4360.4063,756.9079 4360.4375,756.8767 Q4360.4688,756.8454 4360.4688,756.7204 L4360.4688,747.2361 Q4360.4688,747.1111 4360.4375,747.0798 Q4360.4063,747.0486 4360.2188,747.0486 L4358.3438,747.0486 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="49" x="4379.25" y="757.8352">
+      
+      
+      
+      AIReq
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="4291.5" x2="4488.5" y1="766.2673" y2="766.2673">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="4291.5" x2="4488.5" y1="774.2673" y2="774.2673">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="187" x="4296.5" y="792.3425">
+      
+      
+      
+      +supportCache(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="168" x="4296.5" y="809.3571">
+      
+      
+      
+      +getCacheKey(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="174" x="4296.5" y="826.3718">
+      
+      
+      
+      +getUniqueKey(): String
+     </text>
+    </g>
+    <g>
+     <rect codeline="69" fill="#FFFFFF" height="61.0146" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="169" x="4086.5" y="755.2873">
+     </rect>
+     <ellipse cx="4138.75" cy="769.2873" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M4135.3438,764.0686 L4135.3438,762.9748 L4141.3438,762.9748 L4141.3438,764.0686 L4139.4688,764.0686 Q4139.3281,764.0686 4139.2734,764.1076 Q4139.2188,764.1467 4139.2188,764.2561 L4139.2188,773.7404 Q4139.2188,773.8498 4139.2734,773.8889 Q4139.3281,773.9279 4139.4688,773.9279 L4141.3438,773.9279 L4141.3438,775.0217 L4135.3438,775.0217 L4135.3438,773.9279 L4137.2188,773.9279 Q4137.4063,773.9279 4137.4375,773.8967 Q4137.4688,773.8654 4137.4688,773.7404 L4137.4688,764.2561 Q4137.4688,764.1311 4137.4375,764.0998 Q4137.4063,764.0686 4137.2188,764.0686 L4135.3438,764.0686 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="57" x="4156.25" y="774.8552">
+      
+      
+      
+      AIResp
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="4087.5" x2="4254.5" y1="783.2873" y2="783.2873">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="4087.5" x2="4254.5" y1="791.2873" y2="791.2873">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="157" x="4092.5" y="809.3625">
+      
+      
+      
+      +isSuccess(): boolean
+     </text>
+    </g>
+    <g>
+     <rect codeline="73" fill="#FFFFFF" height="129.0732" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="301" x="3750.5" y="721.2573">
+     </rect>
+     <ellipse cx="3781.05" cy="735.2573" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M3782.0031,735.9917 L3779.55,735.9917 L3779.0344,738.2261 Q3778.9719,738.5386 3778.9719,738.6948 Q3778.9719,738.8979 3779.0188,739.0229 Q3779.0656,739.1479 3779.2844,739.1479 L3779.8313,739.1479 L3779.8313,740.2417 L3776.6906,740.2417 L3776.6906,739.1479 L3777.2219,739.1479 Q3777.3625,739.1479 3777.4641,739.062 Q3777.5656,738.9761 3777.6125,738.7104 L3780.2688,728.3354 L3781.8,727.8354 L3784.3938,738.6792 Q3784.5031,738.9604 3784.6125,739.0542 Q3784.7219,739.1479 3784.8625,739.1479 L3785.4094,739.1479 L3785.4094,740.2417 L3781.8625,740.2417 L3781.8625,739.1479 L3782.4719,739.1479 Q3782.6438,739.1479 3782.6516,739.1245 Q3782.6594,739.1011 3782.6594,739.0386 Q3782.6594,738.8198 3782.6125,738.6636 L3782.0031,735.9917 Z M3777.7531,739.1479 L3777.7531,739.1479 Z M3778.425,739.1479 L3778.425,739.1479 Z M3783.1438,739.1479 L3783.1438,739.1479 Z M3784.2688,739.1479 L3784.2688,739.1479 Z M3780.6125,730.0854 L3781.0813,730.0854 L3779.8625,734.8979 L3781.7688,734.8979 L3780.6125,730.0854 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="206" x="3796.95" y="740.8252">
+      
+      
+      
+      AbstractWorkFlowAdapter
+     </text>
+     <rect fill="#FFFFFF" height="16.584" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:2.0,2.0;" width="26" x="4028.5" y="718.2573">
+     </rect>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="24" x="4029.5" y="731.3218">
+      
+      
+      
+      R, S
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3751.5" x2="4050.5" y1="749.2573" y2="749.2573">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="282" x="3756.5" y="767.3325">
+      
+      
+      
+      -applicationContext: ApplicationContext
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="242" x="3756.5" y="784.3471">
+      
+      
+      
+      -activities: List&lt;ActionDescriptor&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3751.5" x2="4050.5" y1="791.2866" y2="791.2866">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="152" x="3756.5" y="809.3618">
+      
+      
+      
+      +initAllActions(): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="289" x="3756.5" y="826.3764">
+      
+      
+      
+      +getAllActions(): List&lt;ActionDescriptor&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="249" x="3756.5" y="843.3911">
+      
+      
+      
+      #buildAllNodesClass(): List&lt;Class&gt;
+     </text>
+    </g>
+    <g>
+     <rect codeline="86" fill="#FFFFFF" height="44" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="96" x="223" y="763.7973">
+     </rect>
+     <ellipse cx="236" cy="777.7973" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M232.5938,772.5786 L232.5938,771.4848 L238.5938,771.4848 L238.5938,772.5786 L236.7188,772.5786 Q236.5781,772.5786 236.5234,772.6176 Q236.4688,772.6567 236.4688,772.7661 L236.4688,782.2504 Q236.4688,782.3598 236.5234,782.3989 Q236.5781,782.4379 236.7188,782.4379 L238.5938,782.4379 L238.5938,783.5317 L232.5938,783.5317 L232.5938,782.4379 L234.4688,782.4379 Q234.6563,782.4379 234.6875,782.4067 Q234.7188,782.3754 234.7188,782.2504 L234.7188,772.7661 Q234.7188,772.6411 234.6875,772.6098 Q234.6563,772.5786 234.4688,772.5786 L232.5938,772.5786 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="68" x="248" y="783.3652">
+      
+      
+      
+      AIAction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="224" x2="318" y1="791.7973" y2="791.7973">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="224" x2="318" y1="799.7973" y2="799.7973">
+     </line>
+    </g>
+    <g>
+     <rect codeline="90" fill="#FFFFFF" height="44" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="153" x="194.5" y="1032.3773">
+     </rect>
+     <ellipse cx="207.5" cy="1046.3773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M204.0938,1041.1586 L204.0938,1040.0648 L210.0938,1040.0648 L210.0938,1041.1586 L208.2188,1041.1586 Q208.0781,1041.1586 208.0234,1041.1976 Q207.9688,1041.2367 207.9688,1041.3461 L207.9688,1050.8304 Q207.9688,1050.9398 208.0234,1050.9789 Q208.0781,1051.0179 208.2188,1051.0179 L210.0938,1051.0179 L210.0938,1052.1117 L204.0938,1052.1117 L204.0938,1051.0179 L205.9688,1051.0179 Q206.1563,1051.0179 206.1875,1050.9867 Q206.2188,1050.9554 206.2188,1050.8304 L206.2188,1041.3461 Q206.2188,1041.2211 206.1875,1041.1898 Q206.1563,1041.1586 205.9688,1041.1586 L204.0938,1041.1586 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="125" x="219.5" y="1051.9452">
+      
+      
+      
+      AIReduceAction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="195.5" x2="346.5" y1="1060.3773" y2="1060.3773">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="195.5" x2="346.5" y1="1068.3773" y2="1068.3773">
+     </line>
+    </g>
+    <g>
+     <rect codeline="94" fill="#FFFFFF" height="129.0732" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="385" x="53.5" y="1207.3773">
+     </rect>
+     <ellipse cx="188.75" cy="1221.3773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M185.3438,1216.1586 L185.3438,1215.0648 L191.3438,1215.0648 L191.3438,1216.1586 L189.4688,1216.1586 Q189.3281,1216.1586 189.2734,1216.1976 Q189.2188,1216.2367 189.2188,1216.3461 L189.2188,1225.8304 Q189.2188,1225.9398 189.2734,1225.9789 Q189.3281,1226.0179 189.4688,1226.0179 L191.3438,1226.0179 L191.3438,1227.1117 L185.3438,1227.1117 L185.3438,1226.0179 L187.2188,1226.0179 Q187.4063,1226.0179 187.4375,1225.9867 Q187.4688,1225.9554 187.4688,1225.8304 L187.4688,1216.3461 Q187.4688,1216.2211 187.4375,1216.1898 Q187.4063,1216.1586 187.2188,1216.1586 L185.3438,1216.1586 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="107" x="206.25" y="1226.9452">
+      
+      
+      
+      AILoopAction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="54.5" x2="437.5" y1="1235.3773" y2="1235.3773">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="54.5" x2="437.5" y1="1243.3773" y2="1243.3773">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="373" x="59.5" y="1261.4525">
+      
+      
+      
+      +reduce(allResult: List&lt;ActionResult&gt;): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="342" x="59.5" y="1278.4671">
+      
+      
+      
+      +getExecutionActions(): List&lt;ActionDescriptor&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="248" x="59.5" y="1295.4818">
+      
+      
+      
+      +buildAllNodesClass(): List&lt;Class&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="137" x="59.5" y="1312.4964">
+      
+      
+      
+      +parallel(): boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="140" x="59.5" y="1329.5111">
+      
+      
+      
+      +iterator(): Iterator
+     </text>
+    </g>
+    <g>
+     <rect codeline="102" fill="#FFFFFF" height="112.0586" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="441" x="473.5" y="1215.8773">
+     </rect>
+     <ellipse cx="640.25" cy="1229.8773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M636.8438,1224.6586 L636.8438,1223.5648 L642.8438,1223.5648 L642.8438,1224.6586 L640.9688,1224.6586 Q640.8281,1224.6586 640.7734,1224.6976 Q640.7188,1224.7367 640.7188,1224.8461 L640.7188,1234.3304 Q640.7188,1234.4398 640.7734,1234.4789 Q640.8281,1234.5179 640.9688,1234.5179 L642.8438,1234.5179 L642.8438,1235.6117 L636.8438,1235.6117 L636.8438,1234.5179 L638.7188,1234.5179 Q638.9063,1234.5179 638.9375,1234.4867 Q638.9688,1234.4554 638.9688,1234.3304 L638.9688,1224.8461 Q638.9688,1224.7211 638.9375,1224.6898 Q638.9063,1224.6586 638.7188,1224.6586 L636.8438,1224.6586 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="100" x="657.75" y="1235.4452">
+      
+      
+      
+      AIMapAction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="474.5" x2="913.5" y1="1243.8773" y2="1243.8773">
+     </line>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="474.5" x2="913.5" y1="1251.8773" y2="1251.8773">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="429" x="479.5" y="1269.9525">
+      
+      
+      
+      +reduce(allResult: Map&lt;String, ActionResult&gt;): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="278" x="479.5" y="1286.9671">
+      
+      
+      
+      +getMapExecutionActions(): List&lt;Pair&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="292" x="479.5" y="1303.9818">
+      
+      
+      
+      +buildAllNodesClass(): Map&lt;String, List&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="92" x="479.5" y="1320.9964">
+      
+      
+      
+      +map(): Map
+     </text>
+    </g>
+    <g>
+     <rect codeline="113" fill="#FFFFFF" height="210.7305" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="466" x="1266" y="95.7373">
+     </rect>
+     <ellipse cx="1429.25" cy="116.5366" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M1428.6719,122.396 Q1426.6563,122.396 1425.4688,120.896 Q1424.2813,119.396 1424.2813,116.2866 Q1424.2813,113.646 1425.5234,111.8726 Q1426.7656,110.0991 1428.9375,110.0991 Q1429.4531,110.0991 1429.9844,110.2397 Q1430.4063,110.4272 1430.6719,110.4272 Q1430.875,110.4272 1430.9609,110.3882 Q1431.0469,110.3491 1431.5938,109.6147 L1432.4063,113.5991 L1431.375,113.9116 Q1430.8906,112.4116 1430.3125,111.8257 Q1429.7344,111.2397 1428.8125,111.2397 Q1427.6406,111.2397 1426.9375,112.6382 Q1426.2344,114.0366 1426.2344,116.2085 Q1426.2344,118.5991 1426.8359,119.8569 Q1427.4375,121.1147 1428.75,121.1147 Q1429.6719,121.1147 1430.3438,120.4351 Q1431.0156,119.7554 1431.3438,118.1929 L1432.3906,118.6772 Q1431.9844,120.4429 1431,121.4194 Q1430.0156,122.396 1428.6719,122.396 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="49" x="1488.25" y="112.8018">
+      
+      
+      
+      «static»
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="132" x="1446.75" y="129.3965">
+      
+      
+      
+      AIProcessEngine
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1267" x2="1731" y1="137.3359" y2="137.3359">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="300" x="1272" y="155.4111">
+      
+      
+      
+      +start(code: String, req: R, resp: S): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="454" x="1272" y="172.4258">
+      
+      
+      
+      +start(code: String, req: R, resp: S, contextParams: Map): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="257" x="1272" y="189.4404">
+      
+      
+      
+      +getBpm(code: String): AIWorkflow
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1267" x2="1731" y1="196.3799" y2="196.3799">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="408" x="1272" y="214.4551">
+      
+      
+      
+      -runActions(req, allActions, contextParams): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="449" x="1272" y="231.4697">
+      
+      
+      
+      -runAction(req, contextParams, actionDescriptor): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="283" x="1272" y="248.4844">
+      
+      
+      
+      -runLoopAction(...): List&lt;ActionResult&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="332" x="1272" y="265.499">
+      
+      
+      
+      -runMapAction(...): Map&lt;String, ActionResult&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="301" x="1272" y="282.5137">
+      
+      
+      
+      -convertToMap(req): Map&lt;String, Object&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="401" x="1272" y="299.5283">
+      
+      
+      
+      -resolve(actionParams, classParams, param, req): Object
+     </text>
+    </g>
+    <g>
+     <rect codeline="126" fill="#FFFFFF" height="142.6719" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="371" x="1767.5" y="129.7673">
+     </rect>
+     <ellipse cx="1873.25" cy="150.5666" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M1872.6719,156.426 Q1870.6563,156.426 1869.4688,154.926 Q1868.2813,153.426 1868.2813,150.3166 Q1868.2813,147.676 1869.5234,145.9026 Q1870.7656,144.1291 1872.9375,144.1291 Q1873.4531,144.1291 1873.9844,144.2697 Q1874.4063,144.4572 1874.6719,144.4572 Q1874.875,144.4572 1874.9609,144.4182 Q1875.0469,144.3791 1875.5938,143.6447 L1876.4063,147.6291 L1875.375,147.9416 Q1874.8906,146.4416 1874.3125,145.8557 Q1873.7344,145.2697 1872.8125,145.2697 Q1871.6406,145.2697 1870.9375,146.6682 Q1870.2344,148.0666 1870.2344,150.2385 Q1870.2344,152.6291 1870.8359,153.8869 Q1871.4375,155.1447 1872.75,155.1447 Q1873.6719,155.1447 1874.3438,154.4651 Q1875.0156,153.7854 1875.3438,152.2229 L1876.3906,152.7072 Q1875.9844,154.4729 1875,155.4494 Q1874.0156,156.426 1872.6719,156.426 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="72" x="1930.75" y="146.8318">
+      
+      
+      
+      «Singleton»
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="152" x="1890.75" y="163.4265">
+      
+      
+      
+      AIWorkFlowLoader
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1768.5" x2="2137.5" y1="171.3659" y2="171.3659">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="309" x="1773.5" y="189.4411">
+      
+      
+      
+      -workFlowCache: Map&lt;String, AIWorkflow&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1768.5" x2="2137.5" y1="196.3806" y2="196.3806">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="359" x="1773.5" y="214.4558">
+      
+      
+      
+      +init(applicationContext: ApplicationContext): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="231" x="1773.5" y="231.4704">
+      
+      
+      
+      +load(code: String): AIWorkflow
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="189" x="1773.5" y="248.4851">
+      
+      
+      
+      +get(): AIWorkFlowLoader
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="290" x="1773.5" y="265.4997">
+      
+      
+      
+      -buildCode(workflow, annotation): String
+     </text>
+    </g>
+    <g>
+     <rect codeline="135" fill="#FFFFFF" height="129.0732" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="201" x="1344.5" y="415.8373">
+     </rect>
+     <ellipse cx="1377.3" cy="429.8373" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M1376.7219,435.6967 Q1374.7063,435.6967 1373.5188,434.1967 Q1372.3313,432.6967 1372.3313,429.5873 Q1372.3313,426.9467 1373.5734,425.1732 Q1374.8156,423.3998 1376.9875,423.3998 Q1377.5031,423.3998 1378.0344,423.5404 Q1378.4563,423.7279 1378.7219,423.7279 Q1378.925,423.7279 1379.0109,423.6889 Q1379.0969,423.6498 1379.6438,422.9154 L1380.4563,426.8998 L1379.425,427.2123 Q1378.9406,425.7123 1378.3625,425.1264 Q1377.7844,424.5404 1376.8625,424.5404 Q1375.6906,424.5404 1374.9875,425.9389 Q1374.2844,427.3373 1374.2844,429.5092 Q1374.2844,431.8998 1374.8859,433.1576 Q1375.4875,434.4154 1376.8,434.4154 Q1377.7219,434.4154 1378.3938,433.7357 Q1379.0656,433.0561 1379.3938,431.4936 L1380.4406,431.9779 Q1380.0344,433.7436 1379.05,434.7201 Q1378.0656,435.6967 1376.7219,435.6967 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="129" x="1393.7" y="435.4052">
+      
+      
+      
+      ActionDescriptor
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1345.5" x2="1544.5" y1="443.8373" y2="443.8373">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="119" x="1350.5" y="461.9125">
+      
+      
+      
+      -action: AIAction
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1345.5" x2="1544.5" y1="468.852" y2="468.852">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="183" x="1350.5" y="486.9271">
+      
+      
+      
+      +getActionName(): String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="189" x="1350.5" y="503.9418">
+      
+      
+      
+      +getRunMethod(): Method
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="186" x="1350.5" y="520.9564">
+      
+      
+      
+      +getIterMethod(): Method
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="189" x="1350.5" y="537.9711">
+      
+      
+      
+      +getMapMethod(): Method
+     </text>
+    </g>
+    <g>
+     <rect codeline="144" fill="#FFFFFF" height="180.1172" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="344" x="1605" y="390.2773">
+     </rect>
+     <ellipse cx="1724.75" cy="404.2773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M1724.1719,410.1367 Q1722.1563,410.1367 1720.9688,408.6367 Q1719.7813,407.1367 1719.7813,404.0273 Q1719.7813,401.3867 1721.0234,399.6132 Q1722.2656,397.8398 1724.4375,397.8398 Q1724.9531,397.8398 1725.4844,397.9804 Q1725.9063,398.1679 1726.1719,398.1679 Q1726.375,398.1679 1726.4609,398.1289 Q1726.5469,398.0898 1727.0938,397.3554 L1727.9063,401.3398 L1726.875,401.6523 Q1726.3906,400.1523 1725.8125,399.5664 Q1725.2344,398.9804 1724.3125,398.9804 Q1723.1406,398.9804 1722.4375,400.3789 Q1721.7344,401.7773 1721.7344,403.9492 Q1721.7344,406.3398 1722.3359,407.5976 Q1722.9375,408.8554 1724.25,408.8554 Q1725.1719,408.8554 1725.8438,408.1757 Q1726.5156,407.4961 1726.8438,405.9336 L1727.8906,406.4179 Q1727.4844,408.1836 1726.5,409.1601 Q1725.5156,410.1367 1724.1719,410.1367 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="97" x="1742.25" y="409.8452">
+      
+      
+      
+      ActionResult
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1606" x2="1948" y1="418.2773" y2="418.2773">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="260" x="1611" y="436.3525">
+      
+      
+      
+      -actionParams: Map&lt;String, Object&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="149" x="1611" y="453.3671">
+      
+      
+      
+      -terminated: boolean
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="1606" x2="1948" y1="460.3066" y2="460.3066">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="152" x="1611" y="478.3818">
+      
+      
+      
+      +bind(): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="332" x="1611" y="495.3964">
+      
+      
+      
+      +bind(k1: String, v1: Object, ...): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="272" x="1611" y="512.4111">
+      
+      
+      
+      +bind(bindParams: Map): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="189" x="1611" y="529.4257">
+      
+      
+      
+      +terminate(): ActionResult
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="175" x="1611" y="546.4404">
+      
+      
+      
+      +get&lt;T&gt;(key: String): T
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="179" x="1611" y="563.455">
+      
+      
+      
+      +isTerminated(): boolean
+     </text>
+    </g>
+    <g>
+     <rect codeline="160" fill="#FFFFFF" height="227.7451" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="456" x="2195" y="366.4673">
+     </rect>
+     <ellipse cx="2340.25" cy="387.2666" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2339.6719,393.126 Q2337.6563,393.126 2336.4688,391.626 Q2335.2813,390.126 2335.2813,387.0166 Q2335.2813,384.376 2336.5234,382.6026 Q2337.7656,380.8291 2339.9375,380.8291 Q2340.4531,380.8291 2340.9844,380.9697 Q2341.4063,381.1572 2341.6719,381.1572 Q2341.875,381.1572 2341.9609,381.1182 Q2342.0469,381.0791 2342.5938,380.3447 L2343.4063,384.3291 L2342.375,384.6416 Q2341.8906,383.1416 2341.3125,382.5557 Q2340.7344,381.9697 2339.8125,381.9697 Q2338.6406,381.9697 2337.9375,383.3682 Q2337.2344,384.7666 2337.2344,386.9385 Q2337.2344,389.3291 2337.8359,390.5869 Q2338.4375,391.8447 2339.75,391.8447 Q2340.6719,391.8447 2341.3438,391.1651 Q2342.0156,390.4854 2342.3438,388.9229 L2343.3906,389.4072 Q2342.9844,391.1729 2342,392.1494 Q2341.0156,393.126 2339.6719,393.126 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="97" x="2388.25" y="383.5318">
+      
+      
+      
+      «@Component»
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="158" x="2357.75" y="400.1265">
+      
+      
+      
+      AIWorkflowScanner
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2196" x2="2650" y1="408.0659" y2="408.0659">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="276" x="2201" y="426.1411">
+      
+      
+      
+      -aiFunctionScanner: AiFunctionScanner
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="348" x="2201" y="443.1558">
+      
+      
+      
+      -workflowInfoMap: Map&lt;String, AIWorkflowInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="272" x="2201" y="460.1704">
+      
+      
+      
+      -workflowInfos: List&lt;AIWorkflowInfo&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2196" x2="2650" y1="467.1099" y2="467.1099">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="444" x="2201" y="485.1851">
+      
+      
+      
+      +scanWorkflows(applicationContext: ApplicationContext): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="347" x="2201" y="502.1997">
+      
+      
+      
+      +getWorkflowInfo(code: String): AIWorkflowInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="255" x="2201" y="519.2144">
+      
+      
+      
+      +getInstance(): AIWorkflowScanner
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="334" x="2201" y="536.229">
+      
+      
+      
+      -registerExposedWorkflowsAsFunctions(): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="418" x="2201" y="553.2437">
+      
+      
+      
+      -convertWorkflowToFunction(workflowInfo): AiFunctionInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="388" x="2201" y="570.2583">
+      
+      
+      
+      -extractWorkflowInfo(workflow, code): AIWorkflowInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="354" x="2201" y="587.273">
+      
+      
+      
+      -extractActionInfo(actionDescriptor): AIActionInfo
+     </text>
+    </g>
+    <g>
+     <rect codeline="174" fill="#FFFFFF" height="193.7158" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="444" x="2686" y="383.4873">
+     </rect>
+     <ellipse cx="2831.75" cy="404.2866" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2831.1719,410.146 Q2829.1563,410.146 2827.9688,408.646 Q2826.7813,407.146 2826.7813,404.0366 Q2826.7813,401.396 2828.0234,399.6226 Q2829.2656,397.8491 2831.4375,397.8491 Q2831.9531,397.8491 2832.4844,397.9897 Q2832.9063,398.1772 2833.1719,398.1772 Q2833.375,398.1772 2833.4609,398.1382 Q2833.5469,398.0991 2834.0938,397.3647 L2834.9063,401.3491 L2833.875,401.6616 Q2833.3906,400.1616 2832.8125,399.5757 Q2832.2344,398.9897 2831.3125,398.9897 Q2830.1406,398.9897 2829.4375,400.3882 Q2828.7344,401.7866 2828.7344,403.9585 Q2828.7344,406.3491 2829.3359,407.6069 Q2829.9375,408.8647 2831.25,408.8647 Q2832.1719,408.8647 2832.8438,408.1851 Q2833.5156,407.5054 2833.8438,405.9429 L2834.8906,406.4272 Q2834.4844,408.1929 2833.5,409.1694 Q2832.5156,410.146 2831.1719,410.146 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="107" x="2868.25" y="400.5518">
+      
+      
+      
+      «InitializingBean»
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="145" x="2849.25" y="417.1465">
+      
+      
+      
+      AiFunctionScanner
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2687" x2="3129" y1="425.0859" y2="425.0859">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="259" x="2692" y="443.1611">
+      
+      
+      
+      -functionInfos: List&lt;AiFunctionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="212" x="2692" y="460.1758">
+      
+      
+      
+      -packageNames: List&lt;String&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2687" x2="3129" y1="467.1152" y2="467.1152">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="163" x="2692" y="485.1904">
+      
+      
+      
+      +scanFunctions(): void
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="432" x="2692" y="502.2051">
+      
+      
+      
+      +scanFunctions(packageName: String): List&lt;AiFunctionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="394" x="2692" y="519.2197">
+      
+      
+      
+      +scanFunctions(clazz: Class&lt;?&gt;): List&lt;AiFunctionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="301" x="2692" y="536.2344">
+      
+      
+      
+      +getFunctionInfos(): List&lt;AiFunctionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="362" x="2692" y="553.249">
+      
+      
+      
+      +getExposedFunctionInfos(): List&lt;AiFunctionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="395" x="2692" y="570.2637">
+      
+      
+      
+      +getFunctionInfoByName(name: String): AiFunctionInfo
+     </text>
+    </g>
+    <g>
+     <rect codeline="186" fill="#FFFFFF" height="125.6572" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="529" x="3165.5" y="417.5073">
+     </rect>
+     <ellipse cx="3350.75" cy="438.3066" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M3350.1719,444.166 Q3348.1563,444.166 3346.9688,442.666 Q3345.7813,441.166 3345.7813,438.0566 Q3345.7813,435.416 3347.0234,433.6426 Q3348.2656,431.8691 3350.4375,431.8691 Q3350.9531,431.8691 3351.4844,432.0097 Q3351.9063,432.1972 3352.1719,432.1972 Q3352.375,432.1972 3352.4609,432.1582 Q3352.5469,432.1191 3353.0938,431.3847 L3353.9063,435.3691 L3352.875,435.6816 Q3352.3906,434.1816 3351.8125,433.5957 Q3351.2344,433.0097 3350.3125,433.0097 Q3349.1406,433.0097 3348.4375,434.4082 Q3347.7344,435.8066 3347.7344,437.9785 Q3347.7344,440.3691 3348.3359,441.6269 Q3348.9375,442.8847 3350.25,442.8847 Q3351.1719,442.8847 3351.8438,442.2051 Q3352.5156,441.5254 3352.8438,439.9629 L3353.8906,440.4472 Q3353.4844,442.2129 3352.5,443.1894 Q3351.5156,444.166 3350.1719,444.166 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="97" x="3395.25" y="434.5718">
+      
+      
+      
+      «@Component»
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="151" x="3368.25" y="451.1665">
+      
+      
+      
+      AiFunctionExecutor
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3166.5" x2="3693.5" y1="459.1059" y2="459.1059">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="210" x="3171.5" y="477.1811">
+      
+      
+      
+      -objectMapper: ObjectMapper
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="3166.5" x2="3693.5" y1="484.1206" y2="484.1206">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="517" x="3171.5" y="502.1958">
+      
+      
+      
+      +executeFunction(functionInfo: AiFunctionInfo, arguments: Map): Object
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="425" x="3171.5" y="519.2104">
+      
+      
+      
+      -convertValue(value: Object, targetType: Class&lt;?&gt;): Object
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="344" x="3171.5" y="536.2251">
+      
+      
+      
+      -isPrimitiveOrWrapper(clazz: Class&lt;?&gt;): boolean
+     </text>
+    </g>
+    <g>
+     <rect codeline="198" fill="#FFFFFF" height="214.1465" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="317" x="2338.5" y="678.7173">
+     </rect>
+     <ellipse cx="2428.75" cy="692.7173" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2428.1719,698.5767 Q2426.1563,698.5767 2424.9688,697.0767 Q2423.7813,695.5767 2423.7813,692.4673 Q2423.7813,689.8267 2425.0234,688.0532 Q2426.2656,686.2798 2428.4375,686.2798 Q2428.9531,686.2798 2429.4844,686.4204 Q2429.9063,686.6079 2430.1719,686.6079 Q2430.375,686.6079 2430.4609,686.5689 Q2430.5469,686.5298 2431.0938,685.7954 L2431.9063,689.7798 L2430.875,690.0923 Q2430.3906,688.5923 2429.8125,688.0064 Q2429.2344,687.4204 2428.3125,687.4204 Q2427.1406,687.4204 2426.4375,688.8189 Q2425.7344,690.2173 2425.7344,692.3892 Q2425.7344,694.7798 2426.3359,696.0376 Q2426.9375,697.2954 2428.25,697.2954 Q2429.1719,697.2954 2429.8438,696.6157 Q2430.5156,695.9361 2430.8438,694.3736 L2431.8906,694.8579 Q2431.4844,696.6236 2430.5,697.6001 Q2429.5156,698.5767 2428.1719,698.5767 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="129" x="2446.25" y="698.2852">
+      
+      
+      
+      AIWorkflowInfo
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2339.5" x2="2654.5" y1="706.7173" y2="706.7173">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="94" x="2344.5" y="724.7925">
+      
+      
+      
+      -code: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="138" x="2344.5" y="741.8071">
+      
+      
+      
+      -description: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="134" x="2344.5" y="758.8218">
+      
+      
+      
+      -className: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="124" x="2344.5" y="775.8364">
+      
+      
+      
+      -expose: boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="173" x="2344.5" y="792.8511">
+      
+      
+      
+      -enableSession: boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="152" x="2344.5" y="809.8657">
+      
+      
+      
+      -defaultSceneId: long
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="202" x="2344.5" y="826.8804">
+      
+      
+      
+      -actions: List&lt;AIActionInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="249" x="2344.5" y="843.895">
+      
+      
+      
+      -reqInfo: AIWorkflowParameterInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="257" x="2344.5" y="860.9097">
+      
+      
+      
+      -respInfo: AIWorkflowParameterInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="305" x="2344.5" y="877.9243">
+      
+      
+      
+      -actionDescriptors: List&lt;ActionDescriptor&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2339.5" x2="2654.5" y1="884.8638" y2="884.8638">
+     </line>
+    </g>
+    <g>
+     <rect codeline="211" fill="#FFFFFF" height="112.0586" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="315" x="2339.5" y="998.3773">
+     </rect>
+     <ellipse cx="2442.25" cy="1012.3773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2441.6719,1018.2367 Q2439.6563,1018.2367 2438.4688,1016.7367 Q2437.2813,1015.2367 2437.2813,1012.1273 Q2437.2813,1009.4867 2438.5234,1007.7132 Q2439.7656,1005.9398 2441.9375,1005.9398 Q2442.4531,1005.9398 2442.9844,1006.0804 Q2443.4063,1006.2679 2443.6719,1006.2679 Q2443.875,1006.2679 2443.9609,1006.2289 Q2444.0469,1006.1898 2444.5938,1005.4554 L2445.4063,1009.4398 L2444.375,1009.7523 Q2443.8906,1008.2523 2443.3125,1007.6664 Q2442.7344,1007.0804 2441.8125,1007.0804 Q2440.6406,1007.0804 2439.9375,1008.4789 Q2439.2344,1009.8773 2439.2344,1012.0492 Q2439.2344,1014.4398 2439.8359,1015.6976 Q2440.4375,1016.9554 2441.75,1016.9554 Q2442.6719,1016.9554 2443.3438,1016.2757 Q2444.0156,1015.5961 2444.3438,1014.0336 L2445.3906,1014.5179 Q2444.9844,1016.2836 2444,1017.2601 Q2443.0156,1018.2367 2441.6719,1018.2367 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="102" x="2459.75" y="1017.9452">
+      
+      
+      
+      AIActionInfo
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2340.5" x2="2653.5" y1="1026.3773" y2="1026.3773">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="94" x="2345.5" y="1044.4525">
+      
+      
+      
+      -code: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="138" x="2345.5" y="1061.4671">
+      
+      
+      
+      -description: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="134" x="2345.5" y="1078.4818">
+      
+      
+      
+      -className: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="303" x="2345.5" y="1095.4964">
+      
+      
+      
+      -parameters: List&lt;AIActionParameterInfo&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2340.5" x2="2653.5" y1="1102.4359" y2="1102.4359">
+     </line>
+    </g>
+    <g>
+     <rect codeline="218" fill="#FFFFFF" height="231.1611" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="269" x="2698.5" y="670.2173">
+     </rect>
+     <ellipse cx="2771.25" cy="684.2173" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2770.6719,690.0767 Q2768.6563,690.0767 2767.4688,688.5767 Q2766.2813,687.0767 2766.2813,683.9673 Q2766.2813,681.3267 2767.5234,679.5532 Q2768.7656,677.7798 2770.9375,677.7798 Q2771.4531,677.7798 2771.9844,677.9204 Q2772.4063,678.1079 2772.6719,678.1079 Q2772.875,678.1079 2772.9609,678.0689 Q2773.0469,678.0298 2773.5938,677.2954 L2774.4063,681.2798 L2773.375,681.5923 Q2772.8906,680.0923 2772.3125,679.5064 Q2771.7344,678.9204 2770.8125,678.9204 Q2769.6406,678.9204 2768.9375,680.3189 Q2768.2344,681.7173 2768.2344,683.8892 Q2768.2344,686.2798 2768.8359,687.5376 Q2769.4375,688.7954 2770.75,688.7954 Q2771.6719,688.7954 2772.3438,688.1157 Q2773.0156,687.4361 2773.3438,685.8736 L2774.3906,686.3579 Q2773.9844,688.1236 2773,689.1001 Q2772.0156,690.0767 2770.6719,690.0767 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="116" x="2788.75" y="689.7852">
+      
+      
+      
+      AiFunctionInfo
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2699.5" x2="2966.5" y1="698.2173" y2="698.2173">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="99" x="2704.5" y="716.2925">
+      
+      
+      
+      -name: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="138" x="2704.5" y="733.3071">
+      
+      
+      
+      -description: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="134" x="2704.5" y="750.3218">
+      
+      
+      
+      -className: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="154" x="2704.5" y="767.3364">
+      
+      
+      
+      -methodName: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="124" x="2704.5" y="784.3511">
+      
+      
+      
+      -expose: boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="152" x="2704.5" y="801.3657">
+      
+      
+      
+      -functionType: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="104" x="2704.5" y="818.3804">
+      
+      
+      
+      -tags: String[]
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="108" x="2704.5" y="835.395">
+      
+      
+      
+      -author: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="257" x="2704.5" y="852.4097">
+      
+      
+      
+      -parameters: List&lt;AiParameterInfo&gt;
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="171" x="2704.5" y="869.4243">
+      
+      
+      
+      -resultInfo: AiResultInfo
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="124" x="2704.5" y="886.439">
+      
+      
+      
+      -method: Method
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2699.5" x2="2966.5" y1="893.3784" y2="893.3784">
+     </line>
+    </g>
+    <g>
+     <rect codeline="232" fill="#FFFFFF" height="146.0879" rx="2.5" ry="2.5" style="stroke:#000000;stroke-width:1.0;" width="205" x="2737.5" y="981.3773">
+     </rect>
+     <ellipse cx="2772.1" cy="995.3773" fill="#FFFFFF" rx="9" ry="9" style="stroke:#000000;stroke-width:1.0;">
+     </ellipse>
+     <path d="M2771.5219,1001.2367 Q2769.5063,1001.2367 2768.3188,999.7367 Q2767.1313,998.2367 2767.1313,995.1273 Q2767.1313,992.4867 2768.3734,990.7132 Q2769.6156,988.9398 2771.7875,988.9398 Q2772.3031,988.9398 2772.8344,989.0804 Q2773.2563,989.2679 2773.5219,989.2679 Q2773.725,989.2679 2773.8109,989.2289 Q2773.8969,989.1898 2774.4438,988.4554 L2775.2563,992.4398 L2774.225,992.7523 Q2773.7406,991.2523 2773.1625,990.6664 Q2772.5844,990.0804 2771.6625,990.0804 Q2770.4906,990.0804 2769.7875,991.4789 Q2769.0844,992.8773 2769.0844,995.0492 Q2769.0844,997.4398 2769.6859,998.6976 Q2770.2875,999.9554 2771.6,999.9554 Q2772.5219,999.9554 2773.1938,999.2757 Q2773.8656,998.5961 2774.1938,997.0336 L2775.2406,997.5179 Q2774.8344,999.2836 2773.85,1000.2601 Q2772.8656,1001.2367 2771.5219,1001.2367 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="Verdana" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="129" x="2788.9" y="1000.9452">
+      
+      
+      
+      AiParameterInfo
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2738.5" x2="2941.5" y1="1009.3773" y2="1009.3773">
+     </line>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="99" x="2743.5" y="1027.4525">
+      
+      
+      
+      -name: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="138" x="2743.5" y="1044.4671">
+      
+      
+      
+      -description: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="92" x="2743.5" y="1061.4818">
+      
+      
+      
+      -type: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="131" x="2743.5" y="1078.4964">
+      
+      
+      
+      -required: boolean
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="147" x="2743.5" y="1095.5111">
+      
+      
+      
+      -defaultValue: String
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="14" lengthAdjust="spacing" textLength="193" x="2743.5" y="1112.5257">
+      
+      
+      
+      -enumValues: List&lt;String&gt;
+     </text>
+     <line style="stroke:#000000;stroke-width:1.0;" x1="2738.5" x2="2941.5" y1="1119.4652" y2="1119.4652">
+     </line>
+    </g>
+    <g>
+     <path codeline="245" d="M3976.25,537.6473 C3976.25,588.5673 3976.25,660.0073 3976.25,721.0273 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="none" points="3976.25,519.6473,3970.25,537.6473,3982.25,537.6473,3976.25,519.6473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+    </g>
+    <g>
+     <path codeline="246" d="M271,826.2273 C271,876.9173 271,981.7473 271,1032.1873 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="271,808.2273,265,826.2273,277,826.2273,271,808.2273" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+    </g>
+    <g>
+     <path codeline="247" d="M271,1094.8373 C271,1125.3373 271,1163.1173 271,1207.2473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="271,1076.8373,265,1094.8373,277,1094.8373,271,1076.8373" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+    </g>
+    <g>
+     <path codeline="248" d="M365.71,1054.4473 C437.09,1054.4473 514.5,1054.4473 514.5,1054.4473 C514.5,1054.4473 514.5,1151.1873 514.5,1215.6273 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="347.71,1054.4473,365.71,1060.4473,365.71,1048.4473,347.71,1054.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+    </g>
+    <g>
+     <path codeline="251" d="M671,562.2473 C671,592.9073 671,620.4473 671,620.4473 C671,620.4473 3825.75,620.4473 3825.75,620.4473 C3825.75,620.4473 3825.75,567.1773 3825.75,525.7373 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="3825.75,519.7373,3821.75,528.7373,3825.75,524.7373,3829.75,528.7373,3825.75,519.7373" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="83" x="2185.63" y="617.5171">
+      
+      
+      
+      «annotates»
+     </text>
+    </g>
+    <g>
+     <path codeline="252" d="M173.94,515.4473 C213.75,515.4473 255,515.4473 255,515.4473 C255,515.4473 255,693.1073 255,757.6673 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="255,763.6673,259,754.6673,255,758.6673,251,754.6673,255,763.6673" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="83" x="171" y="596.0971">
+      
+      
+      
+      «annotates»
+     </text>
+    </g>
+    <g>
+     <path codeline="253" d="M494,545.3073 C494,602.0673 494,675.4473 494,675.4473 C494,675.4473 2194.86,675.4473 2692.42,675.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="2698.42,675.4473,2689.42,671.4473,2693.42,675.4473,2689.42,679.4473,2698.42,675.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="90" x="1440.14" y="672.5171">
+      
+      
+      
+      «scanned to»
+     </text>
+    </g>
+    <g>
+     <path codeline="254" d="M287,511.3073 C287,573.0373 287,704.0773 287,757.6873 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="287,763.6873,291,754.6873,287,758.6873,283,754.6873,287,763.6873" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="135" x="151" y="634.5671">
+      
+      
+      
+      «annotates params»
+     </text>
+    </g>
+    <g>
+     <path codeline="257" d="M4074.83,519.7573 C4074.83,594.0573 4074.83,747.4473 4074.83,747.4473 C4074.83,747.4473 4191.95,747.4473 4284.28,747.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="4290.28,747.4473,4281.28,743.4473,4285.28,747.4473,4281.28,751.4473,4290.28,747.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="104" x="4075.83" y="738.3971">
+      
+      
+      
+      «type param R»
+     </text>
+    </g>
+    <g>
+     <path codeline="258" d="M4063.17,519.7273 C4063.17,602.4073 4063.17,786.4473 4063.17,786.4473 C4063.17,786.4473 4066.67,786.4473 4080.04,786.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="4086.04,786.4473,4077.04,782.4473,4081.04,786.4473,4077.04,790.4473,4086.04,786.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="105" x="3957.17" y="661.5971">
+      
+      
+      
+      «type param S»
+     </text>
+    </g>
+    <g>
+     <path codeline="261" d="M3901,708.9573 C3901,672.1873 3901,645.4473 3901,645.4473 C3901,645.4473 1486.5,645.4473 1486.5,645.4473 C1486.5,645.4473 1486.5,591.0073 1486.5,544.6473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="3901,720.9573,3905,714.9573,3901,708.9573,3897,714.9573,3901,720.9573" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="56" x="2682.11" y="659.5171">
+      
+      
+      
+      contains
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="27" x="1471.05" y="566.301">
+      
+      
+      
+      0..*
+     </text>
+    </g>
+    <g>
+     <path codeline="262" d="M1403.5,556.5073 C1403.5,646.2673 1403.5,786.4473 1403.5,786.4473 C1403.5,786.4473 535.46,786.4473 319.3,786.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="1403.5,544.5073,1399.5,550.5073,1403.5,556.5073,1407.5,550.5073,1403.5,544.5073" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="39" x="942.37" y="783.5171">
+      
+      
+      
+      wraps
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="8" x="326.9816" y="783.5697">
+      
+      
+      
+      1
+     </text>
+    </g>
+    <g>
+     <path codeline="265" d="M1732.32,201.4473 C1743.95,201.4473 1749.57,201.4473 1761.04,201.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="1767.04,201.4473,1758.04,197.4473,1762.04,201.4473,1758.04,205.4473,1767.04,201.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="30" x="1734.68" y="215.5171">
+      
+      
+      
+      uses
+     </text>
+    </g>
+    <g>
+     <path codeline="266" d="M1668.5,306.6673 C1668.5,334.1573 1668.5,357.5273 1668.5,384.1473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="1668.5,390.1473,1672.5,381.1473,1668.5,385.1473,1664.5,381.1473,1668.5,390.1473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="60" x="1607.5" y="345.4771">
+      
+      
+      
+      produces
+     </text>
+    </g>
+    <g>
+     <path codeline="267" d="M1445,306.6673 C1445,343.4273 1445,377.5373 1445,409.9473 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="1445,415.9473,1449,406.9473,1445,410.9473,1441,406.9473,1445,415.9473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="60" x="1384" y="358.3771">
+      
+      
+      
+      executes
+     </text>
+    </g>
+    <g>
+     <path codeline="268" d="M2138.94,201.4473 C2629.26,201.4473 3920,201.4473 3920,201.4473 C3920,201.4473 3920,358.0973 3920,434.9773 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="3920,440.9773,3924,431.9773,3920,435.9773,3916,431.9773,3920,440.9773" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="100" x="3048.23" y="198.5171">
+      
+      
+      
+      loads &amp; caches
+     </text>
+    </g>
+    <g>
+     <path codeline="271" d="M2651.3,480.4473 C2662.72,480.4473 2668.19,480.4473 2679.6,480.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2685.6,480.4473,2676.6,476.4473,2680.6,480.4473,2676.6,484.4473,2685.6,480.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="116" x="2580.95" y="494.5171">
+      
+      
+      
+      registers exposed
+     </text>
+    </g>
+    <g>
+     <path codeline="272" d="M2494.75,594.5173 C2494.75,621.9673 2494.75,645.1973 2494.75,672.3273 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2494.75,678.3273,2498.75,669.3273,2494.75,673.3273,2490.75,669.3273,2494.75,678.3273" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="60" x="2433.75" y="633.4871">
+      
+      
+      
+      produces
+     </text>
+    </g>
+    <g>
+     <path codeline="273" d="M2833,577.4073 C2833,606.7573 2833,633.2773 2833,663.7373 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2833,669.7373,2837,660.7373,2833,664.7373,2829,660.7373,2833,669.7373" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="60" x="2772" y="620.6371">
+      
+      
+      
+      produces
+     </text>
+    </g>
+    <g>
+     <path codeline="274" d="M2973.72,696.4473 C3149.8,696.4473 3430,696.4473 3430,696.4473 C3430,696.4473 3430,607.2173 3430,543.4273 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2967.72,696.4473,2976.72,700.4473,2972.72,696.4473,2976.72,692.4473,2967.72,696.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="60" x="3214.37" y="693.5171">
+      
+      
+      
+      executes
+     </text>
+    </g>
+    <g>
+     <path codeline="277" d="M2655.65,786.4473 C2669.84,786.4473 2678.12,786.4473 2692.08,786.4473 " fill="none" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:7.0,7.0;">
+     </path>
+     <polygon fill="#000000" points="2698.08,786.4473,2689.08,782.4473,2693.08,786.4473,2689.08,790.4473,2698.08,786.4473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="116" x="2618.87" y="800.5171">
+      
+      
+      
+      &lt;&lt;converts when
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="100" x="2626.87" y="816.3164">
+      
+      
+      
+      expose=true&gt;&gt;
+     </text>
+    </g>
+    <g>
+     <path codeline="280" d="M2497,905.0973 C2497,941.1873 2497,967.9973 2497,998.4873 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2497,893.0973,2493,899.0973,2497,905.0973,2501,899.0973,2497,893.0973" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="56" x="2440" y="942.8671">
+      
+      
+      
+      contains
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="27" x="2468.1016" y="987.695">
+      
+      
+      
+      0..*
+     </text>
+    </g>
+    <g>
+     <path codeline="281" d="M2840,913.6473 C2840,940.7573 2840,956.8973 2840,981.5273 " fill="none" style="stroke:#000000;stroke-width:1.0;">
+     </path>
+     <polygon fill="#000000" points="2840,901.6473,2836,907.6473,2840,913.6473,2844,907.6473,2840,901.6473" style="stroke:#000000;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="56" x="2783" y="938.6571">
+      
+      
+      
+      contains
+     </text>
+     <text fill="#000000" font-family="Verdana" font-size="13" lengthAdjust="spacing" textLength="27" x="2811.5234" y="970.8478">
+      
+      
+      
+      0..*
+     </text>
+    </g>
+   </g>
+  </svg>

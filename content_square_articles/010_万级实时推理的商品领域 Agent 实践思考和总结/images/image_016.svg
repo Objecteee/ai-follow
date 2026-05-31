@@ -1,0 +1,518 @@
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentstyletype="text/css" height="988px" preserveAspectRatio="none" style="width:868px;height:988px;background:#FFFFFF;" version="1.1" viewBox="0 0 868 988" width="868px" zoomAndPan="magnify">
+   <defs>
+   </defs>
+   <g>
+    <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="137" x="358.75" y="24.8135">
+     
+     
+     
+     Prompt管理模块类图
+    </text>
+    <g>
+     <rect codeline="3" fill="#F1F1F1" height="195.8203" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="190" x="149.5" y="785.4775">
+     </rect>
+     <ellipse cx="208.75" cy="801.4775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M208.1719,807.3369 Q206.1563,807.3369 204.9688,805.8369 Q203.7813,804.3369 203.7813,801.2275 Q203.7813,798.5869 205.0234,796.8135 Q206.2656,795.04 208.4375,795.04 Q208.9531,795.04 209.4844,795.1807 Q209.9063,795.3682 210.1719,795.3682 Q210.375,795.3682 210.4609,795.3291 Q210.5469,795.29 211.0938,794.5557 L211.9063,798.54 L210.875,798.8525 Q210.3906,797.3525 209.8125,796.7666 Q209.2344,796.1807 208.3125,796.1807 Q207.1406,796.1807 206.4375,797.5791 Q205.7344,798.9775 205.7344,801.1494 Q205.7344,803.54 206.3359,804.7979 Q206.9375,806.0557 208.25,806.0557 Q209.1719,806.0557 209.8438,805.376 Q210.5156,804.6963 210.8438,803.1338 L211.8906,803.6182 Q211.4844,805.3838 210.5,806.3604 Q209.5156,807.3369 208.1719,807.3369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="63" x="229.25" y="807.0522">
+      
+      
+      
+      Template
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="150.5" x2="338.5" y1="817.4775" y2="817.4775">
+     </line>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="829.2163">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="54" x="169.5" y="836.291">
+      
+      
+      
+      id: Long
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="847.6938">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="169.5" y="854.7686">
+      
+      
+      
+      taskType: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="866.1714">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="169.5" y="873.2461">
+      
+      
+      
+      dimType: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="884.6489">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111" x="169.5" y="891.7236">
+      
+      
+      
+      dimValue: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="903.1265">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111" x="169.5" y="910.2012">
+      
+      
+      
+      language: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="921.604">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="95" x="169.5" y="928.6787">
+      
+      
+      
+      version: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="940.0815">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99" x="169.5" y="947.1563">
+      
+      
+      
+      content: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="157.5" y="958.5591">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="164" x="169.5" y="965.6338">
+      
+      
+      
+      paramaters: List&lt;String&gt;
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="150.5" x2="338.5" y1="973.2979" y2="973.2979">
+     </line>
+    </g>
+    <g>
+     <rect codeline="14" fill="#F1F1F1" height="121.9102" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="369" x="60" y="545.4775">
+     </rect>
+     <ellipse cx="191.25" cy="561.4775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M190.6719,567.3369 Q188.6563,567.3369 187.4688,565.8369 Q186.2813,564.3369 186.2813,561.2275 Q186.2813,558.5869 187.5234,556.8135 Q188.7656,555.04 190.9375,555.04 Q191.4531,555.04 191.9844,555.1807 Q192.4063,555.3682 192.6719,555.3682 Q192.875,555.3682 192.9609,555.3291 Q193.0469,555.29 193.5938,554.5557 L194.4063,558.54 L193.375,558.8525 Q192.8906,557.3525 192.3125,556.7666 Q191.7344,556.1807 190.8125,556.1807 Q189.6406,556.1807 188.9375,557.5791 Q188.2344,558.9775 188.2344,561.1494 Q188.2344,563.54 188.8359,564.7979 Q189.4375,566.0557 190.75,566.0557 Q191.6719,566.0557 192.3438,565.376 Q193.0156,564.6963 193.3438,563.1338 L194.3906,563.6182 Q193.9844,565.3838 193,566.3604 Q192.0156,567.3369 190.6719,567.3369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98" x="211.75" y="567.0522">
+      
+      
+      
+      TemplateStore
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="61" x2="428" y1="577.4775" y2="577.4775">
+     </line>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="61" x2="428" y1="585.4775" y2="585.4775">
+     </line>
+     <ellipse cx="71" cy="600.2163" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="262" x="80" y="604.291">
+      
+      
+      
+      void saveTemplate(Template template)
+     </text>
+     <ellipse cx="71" cy="618.6938" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="219" x="80" y="622.7686">
+      
+      
+      
+      Template getTemplate(String id)
+     </text>
+     <ellipse cx="71" cy="637.1714" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="343" x="80" y="641.2461">
+      
+      
+      
+      List&lt;Template&gt; searchByTaskType(String taskType)
+     </text>
+     <ellipse cx="71" cy="655.6489" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="320" x="80" y="659.7236">
+      
+      
+      
+      List&lt;Template&gt; searchByVersion(String version)
+     </text>
+    </g>
+    <g>
+     <rect codeline="21" fill="#F1F1F1" height="140.3877" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="475" x="7" y="286.4775">
+     </rect>
+     <ellipse cx="178.25" cy="302.4775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M177.6719,308.3369 Q175.6563,308.3369 174.4688,306.8369 Q173.2813,305.3369 173.2813,302.2275 Q173.2813,299.5869 174.5234,297.8135 Q175.7656,296.04 177.9375,296.04 Q178.4531,296.04 178.9844,296.1807 Q179.4063,296.3682 179.6719,296.3682 Q179.875,296.3682 179.9609,296.3291 Q180.0469,296.29 180.5938,295.5557 L181.4063,299.54 L180.375,299.8525 Q179.8906,298.3525 179.3125,297.7666 Q178.7344,297.1807 177.8125,297.1807 Q176.6406,297.1807 175.9375,298.5791 Q175.2344,299.9775 175.2344,302.1494 Q175.2344,304.54 175.8359,305.7979 Q176.4375,307.0557 177.75,307.0557 Q178.6719,307.0557 179.3438,306.376 Q180.0156,305.6963 180.3438,304.1338 L181.3906,304.6182 Q180.9844,306.3838 180,307.3604 Q179.0156,308.3369 177.6719,308.3369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="198.75" y="308.0522">
+      
+      
+      
+      TemplateManager
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="481" y1="318.4775" y2="318.4775">
+     </line>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="15" y="330.2163">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="200" x="27" y="337.291">
+      
+      
+      
+      templateStore: TemplateStore
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="481" y1="344.9551" y2="344.9551">
+     </line>
+     <ellipse cx="18" cy="359.6938" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="308" x="27" y="363.7686">
+      
+      
+      
+      Template createTemplate(Template template)
+     </text>
+     <ellipse cx="18" cy="378.1714" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="315" x="27" y="382.2461">
+      
+      
+      
+      Template updateTemplate(Template template)
+     </text>
+     <ellipse cx="18" cy="396.6489" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="248" x="27" y="400.7236">
+      
+      
+      
+      Template getTemplateById(String id)
+     </text>
+     <ellipse cx="18" cy="415.1265" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="449" x="27" y="419.2012">
+      
+      
+      
+      List&lt;Template&gt; searchTemplates(String taskType, String language)
+     </text>
+    </g>
+    <g>
+     <rect codeline="30" fill="#F1F1F1" height="84.9551" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="310" x="551.5" y="563.9775">
+     </rect>
+     <ellipse cx="687.25" cy="579.9775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M686.6719,585.8369 Q684.6563,585.8369 683.4688,584.3369 Q682.2813,582.8369 682.2813,579.7275 Q682.2813,577.0869 683.5234,575.3135 Q684.7656,573.54 686.9375,573.54 Q687.4531,573.54 687.9844,573.6807 Q688.4063,573.8682 688.6719,573.8682 Q688.875,573.8682 688.9609,573.8291 Q689.0469,573.79 689.5938,573.0557 L690.4063,577.04 L689.375,577.3525 Q688.8906,575.8525 688.3125,575.2666 Q687.7344,574.6807 686.8125,574.6807 Q685.6406,574.6807 684.9375,576.0791 Q684.2344,577.4775 684.2344,579.6494 Q684.2344,582.04 684.8359,583.2979 Q685.4375,584.5557 686.75,584.5557 Q687.6719,584.5557 688.3438,583.876 Q689.0156,583.1963 689.3438,581.6338 L690.3906,582.1182 Q689.9844,583.8838 689,584.8604 Q688.0156,585.8369 686.6719,585.8369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="30" x="707.75" y="585.5522">
+      
+      
+      
+      Rule
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="552.5" x2="860.5" y1="595.9775" y2="595.9775">
+     </line>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="552.5" x2="860.5" y1="603.9775" y2="603.9775">
+     </line>
+     <ellipse cx="562.5" cy="618.7163" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="232" x="571.5" y="622.791">
+      
+      
+      
+      boolean matches(Context context)
+     </text>
+     <ellipse cx="562.5" cy="637.1938" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="284" x="571.5" y="641.2686">
+      
+      
+      
+      Template selectTemplate(Context context)
+     </text>
+    </g>
+    <g>
+     <rect codeline="35" fill="#F1F1F1" height="140.3877" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="310" x="551.5" y="812.7875">
+     </rect>
+     <ellipse cx="668.75" cy="828.7875" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M668.1719,834.6469 Q666.1563,834.6469 664.9688,833.1469 Q663.7813,831.6469 663.7813,828.5375 Q663.7813,825.8969 665.0234,824.1235 Q666.2656,822.35 668.4375,822.35 Q668.9531,822.35 669.4844,822.4907 Q669.9063,822.6782 670.1719,822.6782 Q670.375,822.6782 670.4609,822.6391 Q670.5469,822.6 671.0938,821.8657 L671.9063,825.85 L670.875,826.1625 Q670.3906,824.6625 669.8125,824.0766 Q669.2344,823.4907 668.3125,823.4907 Q667.1406,823.4907 666.4375,824.8891 Q665.7344,826.2875 665.7344,828.4594 Q665.7344,830.85 666.3359,832.1079 Q666.9375,833.3657 668.25,833.3657 Q669.1719,833.3657 669.8438,832.686 Q670.5156,832.0063 670.8438,830.4438 L671.8906,830.9282 Q671.4844,832.6938 670.5,833.6704 Q669.5156,834.6469 668.1719,834.6469 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67" x="689.25" y="834.3622">
+      
+      
+      
+      StaticRule
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="552.5" x2="860.5" y1="844.7875" y2="844.7875">
+     </line>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="559.5" y="856.5263">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="571.5" y="863.601">
+      
+      
+      
+      taskType: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="559.5" y="875.0038">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111" x="571.5" y="882.0786">
+      
+      
+      
+      language: String
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="559.5" y="893.4814">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="95" x="571.5" y="900.5561">
+      
+      
+      
+      version: String
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="552.5" x2="860.5" y1="908.2202" y2="908.2202">
+     </line>
+     <ellipse cx="562.5" cy="922.9589" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="232" x="571.5" y="927.0336">
+      
+      
+      
+      boolean matches(Context context)
+     </text>
+     <ellipse cx="562.5" cy="941.4365" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="284" x="571.5" y="945.5112">
+      
+      
+      
+      Template selectTemplate(Context context)
+     </text>
+    </g>
+    <g>
+     <rect codeline="44" fill="#F1F1F1" height="103.4326" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="282" x="565.5" y="304.9775">
+     </rect>
+     <ellipse cx="663.75" cy="320.9775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M663.1719,326.8369 Q661.1563,326.8369 659.9688,325.3369 Q658.7813,323.8369 658.7813,320.7275 Q658.7813,318.0869 660.0234,316.3135 Q661.2656,314.54 663.4375,314.54 Q663.9531,314.54 664.4844,314.6807 Q664.9063,314.8682 665.1719,314.8682 Q665.375,314.8682 665.4609,314.8291 Q665.5469,314.79 666.0938,314.0557 L666.9063,318.04 L665.875,318.3525 Q665.3906,316.8525 664.8125,316.2666 Q664.2344,315.6807 663.3125,315.6807 Q662.1406,315.6807 661.4375,317.0791 Q660.7344,318.4775 660.7344,320.6494 Q660.7344,323.04 661.3359,324.2979 Q661.9375,325.5557 663.25,325.5557 Q664.1719,325.5557 664.8438,324.876 Q665.5156,324.1963 665.8438,322.6338 L666.8906,323.1182 Q666.4844,324.8838 665.5,325.8604 Q664.5156,326.8369 663.1719,326.8369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="77" x="684.25" y="326.5522">
+      
+      
+      
+      RuleEngine
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="566.5" x2="846.5" y1="336.9775" y2="336.9775">
+     </line>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="573.5" y="348.7163">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111" x="585.5" y="355.791">
+      
+      
+      
+      rules: List&lt;Rule&gt;
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="566.5" x2="846.5" y1="363.4551" y2="363.4551">
+     </line>
+     <ellipse cx="576.5" cy="378.1938" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="256" x="585.5" y="382.2686">
+      
+      
+      
+      Template applyRules(Context context)
+     </text>
+     <ellipse cx="576.5" cy="396.6714" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159" x="585.5" y="400.7461">
+      
+      
+      
+      void addRule(Rule rule)
+     </text>
+    </g>
+    <g>
+     <rect codeline="51" fill="#F1F1F1" height="121.9102" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="404" x="272.5" y="46.4775">
+     </rect>
+     <ellipse cx="447.75" cy="62.4775" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;">
+     </ellipse>
+     <path d="M447.1719,68.3369 Q445.1563,68.3369 443.9688,66.8369 Q442.7813,65.3369 442.7813,62.2275 Q442.7813,59.5869 444.0234,57.8135 Q445.2656,56.04 447.4375,56.04 Q447.9531,56.04 448.4844,56.1807 Q448.9063,56.3682 449.1719,56.3682 Q449.375,56.3682 449.4609,56.3291 Q449.5469,56.29 450.0938,55.5557 L450.9063,59.54 L449.875,59.8525 Q449.3906,58.3525 448.8125,57.7666 Q448.2344,57.1807 447.3125,57.1807 Q446.1406,57.1807 445.4375,58.5791 Q444.7344,59.9775 444.7344,62.1494 Q444.7344,64.54 445.3359,65.7979 Q445.9375,67.0557 447.25,67.0557 Q448.1719,67.0557 448.8438,66.376 Q449.5156,65.6963 449.8438,64.1338 L450.8906,64.6182 Q450.4844,66.3838 449.5,67.3604 Q448.5156,68.3369 447.1719,68.3369 Z " fill="#000000">
+     </path>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45" x="468.25" y="68.0522">
+      
+      
+      
+      Router
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="273.5" x2="675.5" y1="78.4775" y2="78.4775">
+     </line>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="280.5" y="90.2163">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="157" x="292.5" y="97.291">
+      
+      
+      
+      ruleEngine: RuleEngine
+     </text>
+     <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1.0;" width="6" x="280.5" y="108.6938">
+     </rect>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="252" x="292.5" y="115.7686">
+      
+      
+      
+      templateManager: TemplateManager
+     </text>
+     <line style="stroke:#181818;stroke-width:0.5;" x1="273.5" x2="675.5" y1="123.4326" y2="123.4326">
+     </line>
+     <ellipse cx="283.5" cy="138.1714" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="368" x="292.5" y="142.2461">
+      
+      
+      
+      Template selectTemplate(String taskType, String input)
+     </text>
+     <ellipse cx="283.5" cy="156.6489" fill="#84BE84" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;">
+     </ellipse>
+     <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="378" x="292.5" y="160.7236">
+      
+      
+      
+      String generatePrompt(Template template, String input)
+     </text>
+    </g>
+    <g>
+     <path codeline="59" d="M530.07,167.2575 C569.48,209.3075 617.7067,260.75 655.1167,300.66 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="#181818" points="659.22,305.0375,655.9834,295.7357,655.8006,301.3896,650.1467,301.2068,659.22,305.0375" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="27" x="591.5" y="232.2329">
+      
+      
+      
+      uses
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="548.4996" y="190.3573">
+      
+      
+      
+      1
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="644.3293" y="293.72">
+      
+      
+      
+      1
+     </text>
+    </g>
+    <g>
+     <path codeline="60" d="M419.41,167.2575 C386.05,203.1575 347.4439,244.6919 312.5939,282.2019 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="#181818" points="308.51,286.5975,317.5663,282.7267,311.9133,282.9345,311.7055,277.2815,308.51,286.5975" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="27" x="367.5" y="232.2329">
+      
+      
+      
+      uses
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="381.1264" y="190.3573">
+      
+      
+      
+      1
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="306.6985" y="275.2581">
+      
+      
+      
+      1
+     </text>
+    </g>
+    <g>
+     <path codeline="62" d="M244.5,426.4175 C244.5,463.8975 244.5,503.7775 244.5,539.6375 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="#181818" points="244.5,545.6375,248.5,536.6375,244.5,540.6375,240.5,536.6375,244.5,545.6375" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="55" x="245.5" y="491.2329">
+      
+      
+      
+      manages
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="234.85" y="448.4695">
+      
+      
+      
+      1
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="236.0125" y="533.9572">
+      
+      
+      
+      1
+     </text>
+    </g>
+    <g>
+     <path codeline="64" d="M244.5,678.3075 C244.5,713.1275 244.5,745.9575 244.5,785.7175 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="244.5,666.3075,240.5,672.3075,244.5,678.3075,248.5,672.3075,244.5,666.3075" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="37" x="245.5" y="731.2329">
+      
+      
+      
+      stores
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="234.45" y="689.433">
+      
+      
+      
+      1
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="223.7031" y="774.0188">
+      
+      
+      
+      0..*
+     </text>
+    </g>
+    <g>
+     <path codeline="66" d="M706.5,419.8575 C706.5,465.9375 706.5,521.2475 706.5,564.0775 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="706.5,407.8575,702.5,413.8575,706.5,419.8575,710.5,413.8575,706.5,407.8575" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="52" x="707.5" y="491.2329">
+      
+      
+      
+      contains
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="696.15" y="429.7242">
+      
+      
+      
+      1
+     </text>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="684.8438" y="552.4194">
+      
+      
+      
+      0..*
+     </text>
+    </g>
+    <g>
+     <path codeline="68" d="M706.5,665.8475 C706.5,709.1675 706.5,760.3475 706.5,812.2975 " fill="none" style="stroke:#181818;stroke-width:1.0;">
+     </path>
+     <polygon fill="none" points="706.5,647.8475,700.5,665.8475,712.5,665.8475,706.5,647.8475" style="stroke:#181818;stroke-width:1.0;">
+     </polygon>
+     <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="48" x="707.5" y="731.2329">
+      
+      
+      
+      extends
+     </text>
+    </g>
+   </g>
+  </svg>

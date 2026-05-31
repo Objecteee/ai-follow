@@ -1,0 +1,92 @@
+{
+  "scrape_info": {
+    "scrape_time": "2026-05-31 20:15:40",
+    "email": "3038305994@qq.com",
+    "source": "content_square",
+    "content_type": "articles_only",
+    "filter_out": [
+      "videos",
+      "blogs"
+    ],
+    "features": [
+      "pagination",
+      "image_download"
+    ]
+  },
+  "statistics": {
+    "total_articles": 10,
+    "articles_with_content": 10
+  },
+  "articles": [
+    {
+      "title": "Claude Opus 4.8 发布",
+      "url": "https://www.bestblogs.dev/article/0105e0b5?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nIntroducing Claude Opus 4.8\nAnthropic 宣布推出全新旗舰模型 Claude Opus 4.8，在基准测试、诚实度方面均有提升，并新增动态工作流和努力控",
+      "images_count": 14
+    },
+    {
+      "title": "脉搏：前场部署工程师再度火热",
+      "url": "https://www.bestblogs.dev/article/2e174723?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nThe Pulse: Forward deployed engineering heats up again\n《务实工程师》分析了谷歌、OpenAI 和 Anthropic 对前场部署工",
+      "images_count": 3
+    },
+    {
+      "title": "我们如何在多个产品中约束 Claude",
+      "url": "https://www.bestblogs.dev/article/ccb45878?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nHow we contain Claude across products\nAnthropic 分享了其在多个产品中约束 AI 智能体的工程方法，详细介绍了三种隔离模式以及在此过程中遇到",
+      "images_count": 6
+    },
+    {
+      "title": "OpenClaw 与 Hermes：源码里的 AI Agent 架构知识大复盘",
+      "url": "https://www.bestblogs.dev/article/19c7f702?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 8,
+      "content": "⭐ 精选内容\nOpenClaw 与 Hermes：源码里的 AI Agent 架构知识大复盘\n本文通过深度拆解 OpenClaw 和 Hermes 两个开源 AI Agent 框架的源码，系统总结了 ",
+      "images_count": 61
+    },
+    {
+      "title": "动态工作流功能发布 | Claude",
+      "url": "https://www.bestblogs.dev/article/fb002ccf?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nIntroducing dynamic workflows | Claude\nClaude 推出动态工作流功能，可在单次会话中编排数十至数百个并行子智能体，端到端处理复杂的大规模编码任务",
+      "images_count": 2
+    },
+    {
+      "title": "让 AI 自己做增长：基于 OPC 和 Harness 思想的自主增长系统探索",
+      "url": "https://www.bestblogs.dev/article/b4f0ee9e?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\n让 AI 自己做增长：基于 OPC 和 Harness 思想的自主增长系统探索\n本文详细介绍了基于 OPC 和 Harness Engineering 思想构建的 AI 自主增长系统，通",
+      "images_count": 6
+    },
+    {
+      "title": "Harness 的尽头不是缰绳，是镜子：AI 时代最沉默的那场革命",
+      "url": "https://www.bestblogs.dev/article/ca8b7a56?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nHarness 的尽头不是缰绳，是镜子：AI 时代最沉默的那场革命\n本文提出「显形」概念，认为 AI 的真正价值不在于替代人类工作，而在于迫使我们将隐性知识、判断标准和团队品味首次文本化",
+      "images_count": 18
+    },
+    {
+      "title": "Harness Engineering: C 端 AIGC 内容生产自优化实践",
+      "url": "https://www.bestblogs.dev/article/c2e45c87?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\nHarness Engineering: C 端 AIGC 内容生产自优化实践\n本文详细阐述了蚂蚁保保险快查深度解读页面生成系统（DIPG）如何通过离线生成、多 Agent 验证闭环和错",
+      "images_count": 13
+    },
+    {
+      "title": "从透明开发到系统工程：AgentScope 2.0 发布",
+      "url": "https://www.bestblogs.dev/article/1c3f2f5a?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\n从透明开发到系统工程：AgentScope 2.0 发布\nAgentScope 2.0 从透明开发升级为系统工程，聚焦智能体在真实场景中的稳定运行、安全控制与生产级部署能力。\n⭐ 推荐理",
+      "images_count": 17
+    },
+    {
+      "title": "万级实时推理的商品领域 Agent 实践思考和总结",
+      "url": "https://www.bestblogs.dev/article/5cdce5f6?entry=explore_card&from=%2Fexplore%3Ftype%3Darticle",
+      "rating": 2,
+      "content": "⭐ 精选内容\n万级实时推理的商品领域 Agent 实践思考和总结\n本文详细介绍了淘宝商品中心团队构建的万级实时推理商品领域 Agent 架构，采用事件驱动的 Function-Centric 设计，通",
+      "images_count": 26
+    }
+  ]
+}
